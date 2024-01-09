@@ -1,5 +1,3 @@
-# Quick Start
-
 ## Installation
 
 Install `configcat-vue` using npm:
