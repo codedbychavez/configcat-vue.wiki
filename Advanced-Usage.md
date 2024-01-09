@@ -1,5 +1,3 @@
-# Advanced usage
-
 Welcome to the "Advanced Usage" section of the `configcat-vue` documentation. Here, we'll explore advanced ways of using the `configcat-vue` plugin
 
 ## Specifying a polling mode
