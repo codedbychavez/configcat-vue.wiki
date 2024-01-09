@@ -1,82 +1,25 @@
-# Quick Start
+# Introduction
 
-## Installation
+Welcome to the official documentation for the [configcat-vue](https://www.npmjs.com/package/configcat-vue) plugin, a powerful and versatile npm package designed to streamline your feature development workflow. Whether you're a seasoned developer or just starting out, ConfigCat-Vue offers a comprehensive way to leverage all the benefits of using ConfigCat feature flags in your Vue.js applications. This plugin was designed to be simple yet inclusive of all the features offered by other [ConfigCat SDKs](https://configcat.com/docs/sdk-reference/overview/). This plugin empowers you to handle both simple and complex feature management in your Vue.js app, saving you time and effort.
 
-Install `configcat-vue` using npm:
+## What you can do with this plugin
 
-```sh
-npm install configcat-vue
-```
+Here's a quick overview of what you can do with this plugin:
 
-## Setup
+- Easily toggle features in your Vue.js app on and off, even after it is deployed.
+- Experiment with new features and quickly roll them back with the click of a button if things go awry, without taking your app offline.
+- Release specific features in your Vue.js app to targeted users based on demographics such as country, email, or any custom attribute like eye color.
+- Gradually release new features to a specific percentage of users using the percentage rollout feature.
+- Conduct A/B testing of your Vue.js app's features effortlessly.
 
-In your `main.js` file:
+## With you in mind
 
-1. Import the plugin:
+The rest of this documentation provides specific examples of the aforementioned capabilities, along with links to the relevant sections in ConfigCat's JavaScript SDK documentation. These examples and links will help you better understand how to utilize the features of the ConfigCat-Vue plugin effectively.
 
-```js
-import { ConfigCatPlugin } from "configcat-vue";
-```
+By referring to ConfigCat's JavaScript SDK documentation at <https://configcat.com/docs/sdk-reference/js/>, you can access detailed information and further explore the extensive range of options and functionalities offered by the ConfigCat ecosystem.
 
-2. Install the plugin:
+Please note that the provided link is subject to ConfigCat's website and may change over time. Make sure to consult their official documentation for the most up-to-date information.
 
-```js
-app.use(ConfigCatPlugin, {
-  sdkKey: "YOUR-CONFIGCAT-SDK-KEY", // sdkKey is required
-});
-```
+## Want to contribute?
 
-## Usage
-
-In this section, you'll learn how to use the plugin in your Vue.js application.
-
-### Using the FeatureWrapper Component
-
-This package includes a `<FeatureWrapper>` component. It allows you to control which parts of your Vue application (such as components or HTML elements) are displayed when a specific feature flag is enabled. Here's how to use it:
-
-1. In your `.vue` component file, import the `<FeatureWrapper>` component:
-
-```vue
-<script setup lang="ts">
-import { FeatureWrapper } from "configcat-vue";
-
-</script>
-```
-
-2. Use it in your template by passing your feature key as a prop:
-
-```js
-<template>
-  <div class="my-app">
-    <FeatureWrapper featureKey="YOUR-FEATURE-KEY-GOES-HERE">
-      {/* This is displayed when the feature flag is turned on */}
-      <TheNewFeature />
-    </FeatureWrapper>
-  </div>
-</template>
-```
-
-3. Optionally, this component also provides an `#else` and `#loading` template. You can include components or HTML elements within these templates that you want to display when the feature flag is **turned off** or **loading** respectively. Here's an example:
-
-```js
-<FeatureWrapper
-  featureKey="myFirstFeatureFlag"
->
-  <TheNewFeature />
-  <template #else>
-    {/* What you want to display when the feature flag is turned off. You can add anything in this block, like HTML elements or other Vue components */}
-    <div class="feature-not-available-wrapper">
-      <p>Sorry, this feature is not available. Your feature flag is off.</p>
-    </div>
-  </template>
-  <template #loading>
-    {/* What you want to display while the feature flag is loading. You can add anything in this block, like HTML elements or other Vue components */}
-    <div class="loading-wrapper">
-      <p>Loading...</p>
-    </div>
-  </template>
-</FeatureWrapper>
-```
-
-That's it! If you want to explore more advanced usage, check out the [Advanced Usage](/advanced-usage.md) section.
-
+Whether your strengths lie in coding, documentation, testing, or bug reporting, your expertise is highly valued. Visit the [configcat-vue GitHub repository](https://github.com/codedbychavez/configcat-vue), explore the codebase, and embark on your journey to make a meaningful impact. Let's unite our efforts to create something extraordinary and leave a lasting impression.
