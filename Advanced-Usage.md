@@ -94,14 +94,12 @@ The User Object can be passed as a prop to the **FeatureWrapper** component.
 
 ```js
 <script setup lang="ts">
-import { reactive } from 'vue';
+import { red } from 'vue';
 import { FeatureWrapper } from "configcat-vue";
+import { User } from 'configcat-vue'
 
-const state = reactive({
-  userObject: {
-    identifier: 'john@example.com'
-  }
-})
+const user = new User('john@example.com');
+const userObject = ref<User>(user)
 
 </script>
 ```
